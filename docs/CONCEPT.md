@@ -8,7 +8,7 @@ Everyone has a right to a dream. You open a person and see first what they are w
 Dating is a possible result, never the entrance.
 
 ## What makes it different
-1. **Dream first, face second.** The feed shows dreams. The person comes after the story.
+1. **The dream is the headline.** A card shows a person and what they are nearly doing. Looks, height and distance are never the pitch.
 2. **Four ways to help, equal in value:** a word, a hand (time, skill, contact), a thing (lend or pass on), a gift into the jar.
 3. **"What can I give?"** People search by what they have, and see dreams that need exactly that.
 4. **Quiet dreams come first.** Dreams nobody has answered get shown before popular ones. No likes, ranks or follower counts.
