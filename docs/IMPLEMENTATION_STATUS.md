@@ -11,7 +11,7 @@ Updated 2026-12-25. `Tested` means an automated test was run and passed.
 | Email code / Sign in with Apple | | | x | model logic only | | |
 | Account deletion | | | x | x (database); Apple token revocation missing | | |
 | CI workflow (GitHub Actions, `macos-26`) | | | x | x | x | |
-| Screen designs, 35 screens | | | x | awaiting owner approval | | |
+| Screen designs v2 (dreams), 42 screens | | | x | awaiting owner approval | | |
 | **Slice 2** Photos, Storage policies, photo review | x | | | | | |
 | **Slice 3** Discover, block, report | x | | | | | |
 | **Slice 4** Wink, accept/decline, match, chat | x | | | | | |
@@ -19,6 +19,8 @@ Updated 2026-12-25. `Tested` means an automated test was run and passed.
 | **Slice 6** StoreKit 2, credits, Hello/Rose, Premium | x | | | | | |
 | **Slice 7** Moderation tool, notifications, data export | x | | | | | |
 | **Slice 8** TestFlight, App Store | x | | | | | |
+
+> Product direction changed on 2026-12-25: see `CONCEPT.md`. Slices 2 to 6 will be re-cut after the owner approves it.
 
 ## Done criteria per slice
 Server rule + RLS negative tests, unit tests, compiled app, UI states (loading, empty, error, retry), documents updated.
