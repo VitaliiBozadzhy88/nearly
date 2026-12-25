@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+ios/Config/Local.xcconfig
+.env
+.env.*
+!.env.example
+supabase/.temp/
+supabase/.branches/
+*.p8
+*.p12
+*.mobileprovision
