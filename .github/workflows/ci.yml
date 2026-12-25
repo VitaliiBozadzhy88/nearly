@@ -3,6 +3,7 @@ on:
   push: { branches: [main] }
   pull_request:
 permissions: { contents: read }
+concurrency: { group: "ci-${{ github.ref }}", cancel-in-progress: true }
 jobs:
   database:
     runs-on: ubuntu-24.04
@@ -11,7 +12,9 @@ jobs:
       - run: npx --yes supabase@3.8.0 db start
       - run: npx --yes supabase@3.8.0 test db
   ios:
-    runs-on: xcode-27
+    # Xcode 26 meets today's App Store minimum. Move to an Xcode 27 image before April 2027.
+    runs-on: macos-26
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - run: xcodebuild -version && swift --version
