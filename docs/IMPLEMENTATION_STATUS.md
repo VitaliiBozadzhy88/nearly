@@ -11,7 +11,7 @@ Updated 2026-12-25. `Tested` means an automated test was run and passed.
 | Email code / Sign in with Apple | | | x | model logic only | | |
 | Account deletion | | | x | x (database); Apple token revocation missing | | |
 | CI workflow (GitHub Actions, `macos-26`) | | | x | x | x | |
-| Screen designs v2 (dreams), 42 screens | | | x | awaiting owner approval | | |
+| Screen designs v2 (dreams, jar, thank-you, kindnesses), 87 screens | | | x | awaiting owner approval | | |
 | **Slice 2** Photos, Storage policies, photo review | x | | | | | |
 | **Slice 3** Discover, block, report | x | | | | | |
 | **Slice 4** Wink, accept/decline, match, chat | x | | | | | |

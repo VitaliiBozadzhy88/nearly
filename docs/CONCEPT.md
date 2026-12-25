@@ -9,7 +9,7 @@ Dating is a possible result, never the entrance.
 
 ## What makes it different
 1. **Dream first, face second.** The feed shows dreams. The person comes after the story.
-2. **Four ways to help, equal in value:** a word, a hand (time, skill, contact), a thing (lend or pass on), a step (pay part of it, later release).
+2. **Four ways to help, equal in value:** a word, a hand (time, skill, contact), a thing (lend or pass on), a gift into the jar.
 3. **"What can I give?"** People search by what they have, and see dreams that need exactly that.
 4. **Quiet dreams come first.** Dreams nobody has answered get shown before popular ones. No likes, ranks or follower counts.
 5. **The stone.** Progress is an emerald cut facet by facet. Each facet is one person's help. 24 facets make a full stone.
@@ -17,23 +17,30 @@ Dating is a possible result, never the entrance.
 7. **Side by side.** People with nearly the same dream follow each other's progress as friends.
 8. **Meeting is separate from helping.** Single people who opt in ask one question. Others answer it. A talk opens only if both agree. The answer never reveals whether its author has helped.
 
+## The jar
+Owner decision, 2026-12-25: members can open a jar for one step of their dream and others can put money in.
+- A jar has a purpose, a price and what the owner has already put aside.
+- Gifts from EUR 2, once or monthly, named or quiet, alone or together with friends.
+- Everyone sees the words that came with a gift. Only the owner sees amounts, so nobody is compared.
+- When a dream changes, each giver chooses: keep it for later, give it back, or pass it to another dream.
+- Givers can set their own monthly limit.
+- Details and what must be in place before launch: `decisions/0006-the-jar.md`.
+
+## Saying thank you
+Say it (voice), engrave it (words cut into the helper's facet, kept for good), send a postcard, or make a small promise. One note can go to everyone. A plain "thank you" is always enough, and nobody is chased for one. Helpers keep their facets in a private collection.
+
+## Little kindnesses
+Wish luck, a coffee for the road, a song, "saw this, thought of you", a reminder to rest, a surprise planned with other helpers. Big days: everyone thinks of the person at the same moment and the stone glows. Also: one small kindness a day, dreams that are nearly there, dreams that came true, dreams for many, telling us about a friend who would never ask, a dream's diary, "I've met them", and a year in kindness.
+
 ## Rules that do not bend
-- Help never buys a reply, a date, visibility or a favour.
-- Money is switched off between two people who are getting to know each other.
-- Money never goes to a private person's account.
-- Asking for money in a talk is a report reason of its own.
+- A gift never buys a reply, a date, visibility or a favour.
+- All money goes through the jar, never through a talk. Asking for money outside it is a report reason of its own.
+- NEARLY takes nothing from gifts.
 - Everything already decided on age 18+, location, blocking and consent still applies.
 
-## Release 1
-Dreams with steps and a self-reported "put aside" amount; words, hands and things; the stone; one question to meet; talks; Nearby; pass it on; report, block and review by our team; NEARLY Plus subscription.
-**No money between members in release 1.**
-
-## Paying for a step: later, after legal advice
-- Apple allows person-to-person gifts without in-app purchase only if optional and 100% reaches the receiver, and not tied to digital content (Guideline 3.2.1(vii)).
-- Denmark: public fundraising normally needs a permit from Indsamlingsnævnet before it starts. Collections among people who know the collector can be exempt.
-- Danish tax: money collected for a private purpose has been ruled taxable income for the receiver.
-- Stripe does not support person-to-person money transmission; a different payment partner or a pay-the-provider model is needed.
-- Preferred model: the supporter pays the school, shop or carrier directly for one step.
+## Releases
+1. Dreams, steps, words, hands and things, the stone, thank-you, kindnesses, talks, Nearby, safety, NEARLY Plus.
+2. The jar, as soon as the conditions in ADR 0006 are met. Release 1 shows what someone is saving for and how far they are.
 
 ## What it replaces
 Hello, Rose, signal credits, daily swipe set and matching by profile. The accounts, consent, age gate, session and deletion code stays as it is. Profile fields change: intent and interests give way to dream, steps and "open to meeting".
@@ -45,7 +52,9 @@ Hello, Rose, signal credits, daily swipe set and matching by profile. The accoun
 - Marcellus for headings, Hanken Grotesk for text (both SIL Open Font License).
 - Tone: plain, warm, a little dry. Talks like a friend, never like a coach or a shop.
 
+## Pictures
+Dreams are illustrated with facets. People are shown in photographs. The portraits in the mock-ups are AI-generated, fictional people from `faker-js/assets-person-portrait` (CC0).
+
 ## Open decisions
-1. Owner approval of concept and design.
-2. Release 1 without money between members.
-3. Relationship status: shown only as "single and open to meeting someone". Whether to ask who someone wants to meet (ADR 0005) is still open.
+1. Owner approval of the extended design (87 screens).
+2. Whether to ask who someone wants to meet (ADR 0005).
