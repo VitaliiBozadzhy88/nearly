@@ -1,0 +1,22 @@
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+jobs:
+  database:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: npx --yes supabase@3.8.0 db start
+      - run: npx --yes supabase@3.8.0 test db
+  ios:
+    runs-on: xcode-27
+    steps:
+      - uses: actions/checkout@v4
+      - run: xcodebuild -version && swift --version
+      - run: scripts/test_kit.sh
+      - name: Local placeholder config (no server is contacted)
+        run: |
+          printf 'SUPABASE_URL = http:/$()/localhost:54321\nSUPABASE_PUBLISHABLE_KEY = sb_publishable_ci\n' > ios/Config/Local.xcconfig
+      - run: scripts/test_app.sh
