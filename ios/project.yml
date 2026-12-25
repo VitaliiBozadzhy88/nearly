@@ -1,0 +1,62 @@
+# Source of truth for NEARLY.xcodeproj. Regenerate with XcodeGen 2.49.1: `cd ios && xcodegen`
+name: NEARLY
+options:
+  minimumXcodeGenVersion: 2.49.1
+  deploymentTarget: { iOS: "17.0" }
+  createIntermediateGroups: true
+configFiles: { Debug: Config/App.xcconfig, Release: Config/App.xcconfig }
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1"
+    GCC_TREAT_WARNINGS_AS_ERRORS: false
+packages:
+  NearlyKit: { path: NearlyKit }
+targets:
+  NEARLY:
+    type: application
+    platform: iOS
+    sources: [NEARLY]
+    dependencies:
+      - package: NearlyKit
+        products: [NearlyCore, NearlyBackend]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID)
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_EMIT_LOC_STRINGS: true
+        CODE_SIGN_STYLE: Automatic
+    info:
+      path: NEARLY/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: NEARLY
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        LSApplicationCategoryType: public.app-category.social-networking
+        ITSAppUsesNonExemptEncryption: false
+        NSAppTransportSecurity: { NSAllowsLocalNetworking: true }
+        NearlySupabaseURL: $(SUPABASE_URL)
+        NearlySupabasePublishableKey: $(SUPABASE_PUBLISHABLE_KEY)
+        NearlySupportEmail: $(SUPPORT_EMAIL)
+    entitlements:
+      path: NEARLY/Resources/NEARLY.entitlements
+      properties:
+        com.apple.developer.applesignin: [Default]
+  NEARLYUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [NEARLYUITests]
+    dependencies: [{ target: NEARLY }]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).uitests
+        GENERATE_INFOPLIST_FILE: true
+schemes:
+  NEARLY:
+    build: { targets: { NEARLY: all, NEARLYUITests: [test] } }
+    test: { targets: [NEARLYUITests] }

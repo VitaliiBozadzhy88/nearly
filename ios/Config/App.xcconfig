@@ -1,0 +1,8 @@
+// Shared defaults. Real values go to Config/Local.xcconfig (git-ignored); see Local.example.xcconfig.
+APP_BUNDLE_ID = com.nearly.app
+DEVELOPMENT_TEAM =
+SUPABASE_URL =
+SUPABASE_PUBLISHABLE_KEY =
+SUPPORT_EMAIL =
+
+#include? "Local.xcconfig"
